@@ -1,4 +1,5 @@
 # EFMH Theory
+**Stack:** Python 3.12+ (standard library only), Lean 4 / lake, GitHub Actions - 17 papers, Python sims, 334 Lean theorems/lemmas
 
 **Closed-loop energy equates infinite matter perpendicular.**
 
