@@ -1,0 +1,31 @@
+name: Update manifest
+"on":
+  push:
+    paths:
+      - ".github/workflows/update-manifest.yml"
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refresh README hash in manifest
+        run: |
+          set -e
+          sed -i 's|(LICENSE)|(LICENSE.md)|' README.md
+          python3 - <<'PY'
+          import hashlib, pathlib, re
+          h = hashlib.sha256(pathlib.Path('README.md').read_bytes()).hexdigest()
+          p = pathlib.Path('MANIFEST.sha256')
+          t = p.read_text()
+          t2 = re.sub(r'^[0-9a-f]{64}(\s+README\.md)$', h + r'\1', t, flags=re.M)
+          assert t2 != t
+          p.write_text(t2)
+          print(h)
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md MANIFEST.sha256
+          git commit -m "Update manifest for README citation section"
+          git push
