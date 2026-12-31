@@ -63,3 +63,16 @@ Papers and docs: CC BY 4.0 (matches Zenodo). Code: MIT.
 See `LICENSE.md`.
 
 Copyright © 2026 Wade Stansbury (MNWADE / Tekton).
+
+## Citation — whom to cite
+
+If you use, quote, or build on this work, cite the author of record:
+
+> Stansbury, Wade (alias MNWADE / Tekton). *EFMH Theory — V5: The Complete Published Corpus*. Zenodo, 2026. DOI: [10.5281/zenodo.25803797](https://doi.org/10.5281/zenodo.25803797)
+
+Machine-readable citation metadata is in [`CITATION.cff`](CITATION.cff) — use GitHub's **Cite this repository** button (About panel) for APA/BibTeX formats. Please attribute Wade Stansbury (MNWADE / Tekton) in any derivative work, per the [LICENSE](LICENSE).
+
+## Comments, questions, and discussion
+
+- **Questions and open discussion:** use [Discussions](https://github.com/DaGoatman77/efmh-theory/discussions) — comment there.
+- **Bugs, errors, or concrete corrections:** open an [Issue](https://github.com/DaGoatman77/efmh-theory/issues) and comment on it.
