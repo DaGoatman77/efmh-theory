@@ -1,5 +1,5 @@
 # EFMH Theory
-**Stack:** Python 3.12+ (standard library only), Lean 4 / lake, GitHub Actions - 139 papers / 17 published / 79 sims / 34 inventions = 252 firsts, one individual; 515 Python files / 59,339 lines (MEDUSA); 381 Lean full stack (334 in public repo)
+**Stack:** Python 3.12+ (standard library only), Lean 4 / lake, GitHub Actions - 139 papers / 17 published / 79 sims / 34 inventions = 252 firsts, one individual; 515 Python files / 59,339 lines; 381 Lean full stack (334 in public repo)
 
 **Closed-loop energy equates infinite matter perpendicular.**
 
