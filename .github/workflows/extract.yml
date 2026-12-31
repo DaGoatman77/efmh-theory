@@ -15,9 +15,11 @@ jobs:
         run: |
           set -e
           unzip -q efmh-theory-public.zip -d /tmp/extract
+          echo "===VERIFY_YML_START==="
+          cat /tmp/extract/efmh-theory-public/.github/workflows/verify.yml
+          echo "===VERIFY_YML_END==="
           cp -a /tmp/extract/efmh-theory-public/. .
-          rm efmh-theory-public.zip .github/workflows/extract.yml
-          rmdir .github/workflows .github 2>/dev/null || true
+          rm efmh-theory-public.zip .github/workflows/verify.yml
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
