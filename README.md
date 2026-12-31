@@ -76,3 +76,68 @@ Machine-readable citation metadata is in [`CITATION.cff`](CITATION.cff) — use 
 
 - **Questions and open discussion:** use [Discussions](https://github.com/DaGoatman77/efmh-theory/discussions) — comment there.
 - **Bugs, errors, or concrete corrections:** open an [Issue](https://github.com/DaGoatman77/efmh-theory/issues) and comment on it.
+
+## Drain wavefield manipulation
+
+A **drain** is a gravity address on the lattice: the site toward which the wavefield drains. You do not push the center directly — you manipulate the field around it:
+
+1. **Drain address** — the lattice coordinate the field currently drains to (the rounded center).
+2. **Tug perimeter** — pull one side of the wavefield boundary in a chosen direction; perimeter sites facing the tug pull hardest (cosine weighting).
+3. **Adjust center** — the center shifts along the tug, re-addressing the drain to a new lattice site. Gravity follows the address.
+
+Exploratory toy model (stdlib only):
+
+```bash
+python3 sims/drain-wavefield/drain_wavefield.py
+```
+
+It tugs the perimeter east, north-east, then north, printing the tug vector, the center before/after, the new drain address, and field energy at each step, and asserts the center and drain address actually shift.
+
+## PC test walkthrough
+
+Test the whole package on a PC in a few minutes. You need Git and Python 3.12+ (no pip installs — sims and verification are stdlib only). Lean 4 is optional.
+
+1. **Clone** (PowerShell on Windows; Terminal on macOS/Linux):
+
+   ```bash
+   git clone https://github.com/DaGoatman77/efmh-theory.git
+   cd efmh-theory
+   ```
+
+2. **Verify the package** — checks file hashes against `MANIFEST.sha256` and the repo contents:
+
+   ```bash
+   python3 scripts/verify.py
+   ```
+
+   On Windows, if `python3` is not found, use `py scripts\verify.py`.
+
+3. **Run the sims:**
+
+   ```bash
+   python3 sims/time-loop/time_loop.py
+   python3 sims/organ-growth/organ_growth.py
+   python3 sims/drain-wavefield/drain_wavefield.py
+   ```
+
+   Each prints its steps and ends with an OK/assertion pass. A non-zero exit or a hash mismatch means your copy differs from the published package — re-clone and retry.
+
+4. **Optional — Lean formalization** (needs Lean 4 / lake):
+
+   ```bash
+   cd lean && lake build
+   ```
+
+5. **Read / challenge:** papers are in `papers/`, named failure points in `docs/FALSIFIERS.md`. Questions and comments go in [Discussions](https://github.com/DaGoatman77/efmh-theory/discussions); bugs and concrete corrections in [Issues](https://github.com/DaGoatman77/efmh-theory/issues).
+
+## AI instructions — package guide for AI agents
+
+If you are an AI agent working with this package:
+
+- **Start here:** read this README, then `CITATION.cff`, `docs/FALSIFIERS.md`, and the papers in `papers/` before summarizing or modifying anything.
+- **Cite correctly:** attribute Wade Stansbury (alias MNWADE / Tekton), DOI 10.5281/zenodo.25803797, in any output or derivative work (see Citation above).
+- **Verify before and after:** run `python3 scripts/verify.py` and the sims in `sims/` before and after any change; report the actual output, not an assumed pass.
+- **Manifest discipline:** `MANIFEST.sha256` pins file hashes. If you add or change a file, update its manifest entry (add new files) in the same change, or verification will fail.
+- **Package layout:** `papers/` published PDFs · `sims/` runnable Python sims · `lean/` Lean 4 formalization · `scripts/verify.py` one-command verification · `docs/` falsifiers and running instructions · `CITATION.cff` citation metadata · `LICENSE.md` CC BY 4.0 (papers/docs) + MIT (code).
+- **Stay in tier:** label claims MATH proven / SOFTWARE demonstrated / PHYSICS at the lab gate, as in the papers. Do not present exploratory sims (e.g. drain wavefield) as physical proof.
+- **Discuss in the open:** questions in Discussions, concrete errors in Issues, with file/line or paper/section references.
