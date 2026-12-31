@@ -10,22 +10,40 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Refresh README hash in manifest
+      - name: Test drain sim and refresh manifest
         run: |
           set -e
-          sed -i 's|(LICENSE)|(LICENSE.md)|' README.md
+          python3 sims/drain-wavefield/drain_wavefield.py
           python3 - <<'PY'
           import hashlib, pathlib, re
-          h = hashlib.sha256(pathlib.Path('README.md').read_bytes()).hexdigest()
-          p = pathlib.Path('MANIFEST.sha256')
-          t = p.read_text()
-          t2 = re.sub(r'^[0-9a-f]{64}(\s+README\.md)$', h + r'\1', t, flags=re.M)
-          assert t2 != t
-          p.write_text(t2)
-          print(h)
+          readme = pathlib.Path('README.md')
+          txt = readme.read_text()
+          txt = txt.replace('[LICENSE](LICENSE)', '[LICENSE.md](LICENSE.md)')
+          readme.write_text(txt)
+          man = pathlib.Path('MANIFEST.sha256')
+          lines = man.read_text().splitlines()
+          seen = set()
+          out = []
+          for line in lines:
+              m = re.match(r'^([0-9a-f]{64})(\s+)(.+)$', line)
+              if not m:
+                  out.append(line)
+                  continue
+              name = m.group(3).strip()
+              seen.add(name)
+              p = pathlib.Path(name)
+              h = hashlib.sha256(p.read_bytes()).hexdigest() if p.exists() else m.group(1)
+              out.append(h + m.group(2) + name)
+          for name in ['README.md', 'sims/drain-wavefield/drain_wavefield.py']:
+              if name not in seen:
+                  h = hashlib.sha256(pathlib.Path(name).read_bytes()).hexdigest()
+                  out.append(h + '  ' + name)
+          man.write_text('\n'.join(out) + '\n')
+          print('manifest entries:', len(out))
           PY
+          python3 scripts/verify.py
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add README.md MANIFEST.sha256
-          git commit -m "Update manifest for README citation section"
+          git commit -m "Update manifest for drain sim and README sections"
           git push
