@@ -1,0 +1,51 @@
+{
+  "note_degrees_360_over_16": 22.5,
+  "four_tones_hz_octave_dropped": [
+    11.25,
+    22.5,
+    45.0,
+    90.0
+  ],
+  "expressed_10_of_16": 0.625,
+  "forward_6_of_16": 0.375,
+  "closure_error": 0.0,
+  "coherence_cap": 0.9997,
+  "plus1_implied": 0.0003,
+  "scan_peak_freq_hz": 22.4002,
+  "scan_peak_coherence": 0.999618,
+  "crab_address_hz": 22.5,
+  "conditions": [
+    {
+      "condition": "silence (control)",
+      "freq_hz": 0,
+      "coherence_at_source": 0.0,
+      "captured_of_200": 0,
+      "capture_rate": 0.0,
+      "mean_final_radius": 10.1853
+    },
+    {
+      "condition": "off-address tone 180 Hz",
+      "freq_hz": 180.0,
+      "coherence_at_source": 0.0,
+      "captured_of_200": 0,
+      "capture_rate": 0.0,
+      "mean_final_radius": 10.2601
+    },
+    {
+      "condition": "matched tone 22.5 Hz (crab address)",
+      "freq_hz": 22.5,
+      "coherence_at_source": 0.9997,
+      "captured_of_200": 200,
+      "capture_rate": 1.0,
+      "mean_final_radius": 0.8887
+    },
+    {
+      "condition": "matched tone, polarity flipped",
+      "freq_hz": 22.5,
+      "coherence_at_source": 0.9997,
+      "captured_of_200": 0,
+      "capture_rate": 0.0,
+      "mean_final_radius": 24.1482
+    }
+  ]
+}

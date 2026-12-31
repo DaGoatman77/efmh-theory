@@ -1,0 +1,19 @@
+3.6.9.12 quad at 90 deg, merge and mirror, infinite (+-2) forward implied
+   3 at   0 deg
+   6 at  90 deg
+   9 at 180 deg
+  12 at 270 deg
+  total = 360 deg -> closed toroidal loop
+
+human chain around the Earth (hold hands = 1 entity):
+  observer  0: local 12:00, experiencing today, noon
+  observer  6: local 18:00, experiencing today
+  observer 12: local 00:00, experiencing today, midnight
+  observer 18: local 06:00, experiencing today
+  loop closed, no end: True
+
+  day 0: observer experiences 'today' (yesterday's tomorrow, tomorrow's yesterday)
+  day 1: observer experiences 'today' (yesterday's tomorrow, tomorrow's yesterday)
+  day 2: observer experiences 'today' (yesterday's tomorrow, tomorrow's yesterday)
+
+closure error: 0.0  (time is a loop, not a line)

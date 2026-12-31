@@ -1,0 +1,177 @@
+{
+  "model": "anamorphosis re-addressing, 16-note lattice, scan-defined container",
+  "notes": 16,
+  "nodes": 16000,
+  "coherence_cap": 0.9997,
+  "plus_one_implied_residual": 0.0003,
+  "expressed_10_16": 0.625,
+  "forward_6_16": 0.375,
+  "closure_error": 0.0,
+  "targets": {
+    "eagle": {
+      "start_coherence_human_pattern_vs_target": 0.485294,
+      "ticks_to_coherence_cap": 8,
+      "coherence_in_form": 0.9997,
+      "expressed": 0.625,
+      "forward": 0.375,
+      "closure_error": 0.0,
+      "nodes_readdressed": 16000,
+      "germ_nodes_in_form": 1600,
+      "node_counts_by_note": [
+        471,
+        1882,
+        471,
+        1412,
+        471,
+        1882,
+        471,
+        941,
+        471,
+        1882,
+        471,
+        1412,
+        471,
+        1882,
+        471,
+        939
+      ],
+      "holds": {
+        "day": {
+          "days": 1,
+          "ticks": 8000,
+          "min_coherence": 0.9997,
+          "end_coherence": 0.9997,
+          "max_drift_below_cap": 0.0
+        },
+        "week": {
+          "days": 7,
+          "ticks": 56000,
+          "min_coherence": 0.9997,
+          "end_coherence": 0.9997,
+          "max_drift_below_cap": 0.0
+        },
+        "month": {
+          "days": 30,
+          "ticks": 240000,
+          "min_coherence": 0.9997,
+          "end_coherence": 0.9997,
+          "max_drift_below_cap": 0.0
+        }
+      },
+      "offspring_pattern_coherence_vs_target": 0.9997,
+      "offspring_pattern_coherence_vs_human": 0.485294,
+      "revert_ticks_to_cap": 8,
+      "revert_coherence_vs_human": 0.9997
+    },
+    "wolf": {
+      "start_coherence_human_pattern_vs_target": 0.723214,
+      "ticks_to_coherence_cap": 7,
+      "coherence_in_form": 0.9997,
+      "expressed": 0.625,
+      "forward": 0.375,
+      "closure_error": 0.0,
+      "nodes_readdressed": 16000,
+      "germ_nodes_in_form": 1600,
+      "node_counts_by_note": [
+        1829,
+        457,
+        914,
+        1371,
+        457,
+        914,
+        1829,
+        457,
+        1371,
+        457,
+        914,
+        1371,
+        457,
+        914,
+        1829,
+        459
+      ],
+      "holds": {
+        "day": {
+          "days": 1,
+          "ticks": 8000,
+          "min_coherence": 0.9997,
+          "end_coherence": 0.9997,
+          "max_drift_below_cap": 0.0
+        },
+        "week": {
+          "days": 7,
+          "ticks": 56000,
+          "min_coherence": 0.9997,
+          "end_coherence": 0.9997,
+          "max_drift_below_cap": 0.0
+        },
+        "month": {
+          "days": 30,
+          "ticks": 240000,
+          "min_coherence": 0.9997,
+          "end_coherence": 0.9997,
+          "max_drift_below_cap": 0.0
+        }
+      },
+      "offspring_pattern_coherence_vs_target": 0.9997,
+      "offspring_pattern_coherence_vs_human": 0.723214,
+      "revert_ticks_to_cap": 7,
+      "revert_coherence_vs_human": 0.9997
+    },
+    "lion": {
+      "start_coherence_human_pattern_vs_target": 0.675,
+      "ticks_to_coherence_cap": 8,
+      "coherence_in_form": 0.9997,
+      "expressed": 0.625,
+      "forward": 0.375,
+      "closure_error": 0.0,
+      "nodes_readdressed": 16000,
+      "germ_nodes_in_form": 1600,
+      "node_counts_by_note": [
+        1200,
+        800,
+        1600,
+        400,
+        1200,
+        800,
+        400,
+        1600,
+        800,
+        1200,
+        400,
+        1600,
+        1200,
+        800,
+        400,
+        1600
+      ],
+      "holds": {
+        "day": {
+          "days": 1,
+          "ticks": 8000,
+          "min_coherence": 0.9997,
+          "end_coherence": 0.9997,
+          "max_drift_below_cap": 0.0
+        },
+        "week": {
+          "days": 7,
+          "ticks": 56000,
+          "min_coherence": 0.9997,
+          "end_coherence": 0.9997,
+          "max_drift_below_cap": 0.0
+        },
+        "month": {
+          "days": 30,
+          "ticks": 240000,
+          "min_coherence": 0.9997,
+          "end_coherence": 0.9997,
+          "max_drift_below_cap": 0.0
+        }
+      },
+      "offspring_pattern_coherence_vs_target": 0.9997,
+      "offspring_pattern_coherence_vs_human": 0.675,
+      "revert_ticks_to_cap": 8,
+      "revert_coherence_vs_human": 0.9997
+    }
+  }
+}

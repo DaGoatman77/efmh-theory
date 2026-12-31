@@ -1,0 +1,18 @@
+{
+  "expressed_fraction_10_of_16": 0.625,
+  "saturation_percent": 62.5,
+  "forward_fraction_6_of_16": 0.375,
+  "forward_percent": 37.5,
+  "drag_snapshot_plus1_implied_at_plus2": 100.0,
+  "forward_whole_units_expressed": 37,
+  "held_forward_unexpressed": 0.5,
+  "structural_inverse_alpha": 137.0,
+  "codata_2022_inverse_alpha": 137.035999177,
+  "codata_2022_uncertainty": 2.1e-08,
+  "decimal_remainder_drag_closure": 0.035999177000007876,
+  "remainder_positive_and_subunity": true,
+  "alpha_from_structural_integer": 0.0072992700729927005,
+  "alpha_codata": 0.0072973525643314245,
+  "closure_expressed_plus_forward": 1.0,
+  "closure_error": 0.0
+}

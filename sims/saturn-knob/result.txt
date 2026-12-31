@@ -1,0 +1,38 @@
+positions tested: 16
+max flip loss: 0
+engaged  fraction  locked
+      0    0.0000  -
+      1    0.0625  -
+      2    0.1250  -
+      3    0.1875  -
+      4    0.2500  -
+      5    0.3125  -
+      6    0.3750  -
+      7    0.4375  -
+      8    0.5000  -
+      9    0.5625  -
+     10    0.6250  LOCKED
+     11    0.6875  LOCKED
+     12    0.7500  LOCKED
+     13    0.8125  LOCKED
+     14    0.8750  LOCKED
+     15    0.9375  LOCKED
+     16    1.0000  LOCKED
+saturation fraction: 10/16 = 0.6250 = 62.5%
+offset -5 deg, engaged  9/16 -> loss 3.0, not saturated, drifts
+offset -5 deg, engaged 10/16 -> loss 0.0, saturation flip, re-seats, same reading
+offset -5 deg, engaged 16/16 -> loss 0.0, saturation flip, re-seats, same reading
+offset -2 deg, engaged  9/16 -> loss 0.0, holds in tolerance
+offset -2 deg, engaged 10/16 -> loss 0.0, holds in tolerance
+offset -2 deg, engaged 16/16 -> loss 0.0, holds in tolerance
+offset +0 deg, engaged  9/16 -> loss 0.0, holds in tolerance
+offset +0 deg, engaged 10/16 -> loss 0.0, holds in tolerance
+offset +0 deg, engaged 16/16 -> loss 0.0, holds in tolerance
+offset +2 deg, engaged  9/16 -> loss 0.0, holds in tolerance
+offset +2 deg, engaged 10/16 -> loss 0.0, holds in tolerance
+offset +2 deg, engaged 16/16 -> loss 0.0, holds in tolerance
+offset +5 deg, engaged  9/16 -> loss 3.0, not saturated, drifts
+offset +5 deg, engaged 10/16 -> loss 0.0, saturation flip, re-seats, same reading
+offset +5 deg, engaged 16/16 -> loss 0.0, saturation flip, re-seats, same reading
+100-people threshold: 62.5
+estimate given Dec 20: 70-85 -> margin past threshold: 7.5 to 22.5

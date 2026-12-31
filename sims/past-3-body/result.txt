@@ -1,0 +1,21 @@
+NEWTONIAN (equal masses, ring, RK4, 60 time units)
+  3 bodies: max radius      1.06  closest approach 1.629  -> held
+  4 bodies: max radius     50.01  closest approach 0.015  -> BROKE / ejected
+  5 bodies: max radius     50.08  closest approach 0.011  -> BROKE / ejected
+  6 bodies: max radius     50.07  closest approach 0.004  -> BROKE / ejected
+
+EFMH (16-note lattice, +2 slide, 1000 loops)
+   3 bodies: closure error 0.0 deg  min separation 1.663  -> held
+   4 bodies: closure error 0.0 deg  min separation 1.414  -> held
+   5 bodies: closure error 0.0 deg  min separation 1.111  -> held
+   6 bodies: closure error 0.0 deg  min separation 0.765  -> held
+   7 bodies: closure error 0.0 deg  min separation 0.765  -> held
+   8 bodies: closure error 0.0 deg  min separation 0.765  -> held
+   9 bodies: closure error 0.0 deg  min separation 0.390  -> held
+  10 bodies: closure error 0.0 deg  min separation 0.390  -> held
+  11 bodies: closure error 0.0 deg  min separation 0.390  -> held
+  12 bodies: closure error 0.0 deg  min separation 0.390  -> held
+  13 bodies: closure error 0.0 deg  min separation 0.390  -> held
+  14 bodies: closure error 0.0 deg  min separation 0.390  -> held
+  15 bodies: closure error 0.0 deg  min separation 0.390  -> held
+  16 bodies: closure error 0.0 deg  min separation 0.390  -> held
